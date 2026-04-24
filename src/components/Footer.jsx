@@ -1,7 +1,7 @@
 function Footer() {
   return (
-    <footer>
-      <p>© 2026 - Todos los derechos reservados</p>
+    <footer className="bg-gray-900 text-white text-center py-6 mt-10">
+      <p>© 2026 Urban Threads</p>
     </footer>
   );
 }

@@ -1,9 +1,7 @@
 import Header from "../components/Header";
+import Footer from "../components/Footer";
 import Main from "../components/Main";
 import InfoSection from "../components/InfoSection";
-import About from "../components/About";
-import CardsSection from "../components/CardsSection";
-import Footer from "../components/Footer";
 
 function Home() {
   return (
@@ -11,10 +9,7 @@ function Home() {
       <Header />
       <Main />
       <InfoSection />
-      <About />
-      <CardsSection />
       <Footer />
-      
     </>
   );
 }
