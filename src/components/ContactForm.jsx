@@ -31,7 +31,7 @@ function ContactForm() {
 
       <div className="bg-amber-100 border-l-4 border-amber-500 p-4 mb-6">
         <p className="text-amber-700 text-sm">
-          <strong>Demo:</strong> Este formulario guarda datos en localStorage.
+          <strong>Demo:</strong> Este es un formulario de demostracion.
         </p>
       </div>
 
